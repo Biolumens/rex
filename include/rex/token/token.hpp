@@ -3,6 +3,7 @@
 #include <string>
 #include <vector>
 #include <utility>
+#include <stdexcept>
 
 namespace rex::token {
 
@@ -28,9 +29,6 @@ namespace rex::token {
 			size_t num;
 		};
 	};
-
-	extern class Tokenizer;
-
 
 	class Tokenizer {
 	private:

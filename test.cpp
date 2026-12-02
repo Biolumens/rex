@@ -1,9 +1,13 @@
 #include <rex/rex.hpp>
-
+#include <iostream>
 int main(void) {
 
-	rex::token::Token t = rex::token::new_token(std::to_string(__cplusplus));
-	t.print();
+	auto standard = __cplusplus;
 
+	if (standard < 202400L) {
+		std::cout << "Get out of here with that bullshit!" << std::endl;
+	} else {
+		std::cout << "Welcome to C++26 loser" << std::endl;
+	}
 	return 0;
 }
